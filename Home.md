@@ -2,3 +2,5 @@ Welcome to the Skynet-Rewrite wiki!
 
 
 [Commands](https://github.com/Final-Earth-Stuff/Skynet-Rewrite/wiki/Commands)
+
+[Setting up the bot in your server](https://github.com/Final-Earth-Stuff/Skynet-Rewrite/wiki/Setting-up-the-bot-in-your-server)
