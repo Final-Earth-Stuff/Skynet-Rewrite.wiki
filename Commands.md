@@ -11,7 +11,8 @@ Optional field to show only countries in the range that have units of the select
 #### Points
 Optional field to specify number of travel points. Zero by default.
 
-**Paratroopers**  
+**Paratroopers
+
 Optional field to specify if team has paratrooper tech researched. False by default.
 
 ## /dis
