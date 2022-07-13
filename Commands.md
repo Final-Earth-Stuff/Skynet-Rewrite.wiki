@@ -14,10 +14,20 @@ Optional field to show only countries in the range that have units of the select
 Optional field to specify number of travel points. Zero by default.
 
 **Paratroopers**
+Optional field to indicate if paratrooper tech was researched. False by default.
 
 Optional field to specify if team has paratrooper tech researched. False by default.
 
-## /dis
+## /dis <origin> <destination> <points> <paratroopers>
+By default give the distance and time between origin and destination countries with 0 travel points and no paratroopers.
+**Points**
+
+Optional field to specify number of travel points. Zero by default.
+
+**Paratroopers**
+Optional field to indicate if paratrooper tech was researched. False by default.
+
+
 ## /factories
 ## /spawns
 ## /mines
