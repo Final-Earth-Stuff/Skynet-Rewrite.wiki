@@ -84,11 +84,16 @@ Verifies the user using the command. Also updates team role, nickname and rank.
 
 # Admin Commands
 ## /verify-all
+Verifies all users in the server.
+
 ## /role
 ### /role add
+Configure axis/allies/spectator roles for the server. Required for `/verify` to function.
 ### /role remove
 ### /role info
+
 ## /channel
 ### /channel add
+Configure which channels the bot should use for verification, commands, admin logs, troop movement and land and facilities changes.
 ### /channel remove
 ### /channel info
