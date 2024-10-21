@@ -1,4 +1,4 @@
-Invite bot to join server here: https://discord.com/api/oauth2/authorize?client_id=9871217785609551923&permissions=268435456&scope=applications.commands%20bot
+Invite bot to join server here: https://discord.com/api/oauth2/authorize?client_id=871217785609551923&permissions=268435456&scope=applications.commands%20bot
 
 1. Use `/channel add` commands to configure bot channels
 
